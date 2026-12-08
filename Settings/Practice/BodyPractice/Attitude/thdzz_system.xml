@@ -1,0 +1,9 @@
+<BPAttitudes><List>
+	<Def Name="BPAttitudes_sczs"><!--通用常驻-->
+		<DisplayName>上苍之手</DisplayName>
+		<Desc>荒出生时便带有的那一块至尊骨上的宝术。宝骨一度被石毅所夺。不完整版为上苍劫光，号称世间最可怕的劫罚，难以阐述，为天降神光，可破灭万物，斩掉诸天强者，最是恐怖。</Desc>
+		<AtkFabaoCount>999</AtkFabaoCount><!--至少多少个法宝以我为目标时会攻击法宝-->
+		<Modifier>BodyPractice_Attitude_thdzz</Modifier><!--用可见的modfieir-->
+	</Def>
+
+</List></BPAttitudes>

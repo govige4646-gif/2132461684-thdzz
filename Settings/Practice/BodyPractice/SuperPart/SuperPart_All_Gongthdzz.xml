@@ -1,0 +1,453 @@
+<BPSuperPartDefs><List>
+	<Def Name="SuperPart_Gong_thdzz_1"><!--测试秘体-->
+		<Prefix>以身为</Prefix>
+		<Suffix>种</Suffix>
+		<Desc>所有生灵都能修习的人体秘境修炼体系，它与融合道种踏仙路是完全不同的一条“绝路”，将自身看成一片小天地，挖掘自身潜能，开启自身的“门”，与大宇宙并驾齐驱甚至超越，不为九天十地这一界天道规则所容。即是乱古纪元后遮天纪元修炼体系的真正起源。</Desc>
+		<EquptAdvise>Attack</EquptAdvise>
+		<AtkAni>TXlianhuanzhang</AtkAni>
+		<DefAni>TXshoubufangyu</DefAni>
+		<AtkEffect>Effect/gsq/Prefab/tixiu/fx_tuizhang01</AtkEffect>
+		<DefEffect>Effect/gsq/Prefab/tixiu/fx_FYshou01</DefEffect>
+		<Parts>
+			<li Name="LeftHand">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftMetacarpal">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>	
+			
+			<li Name="LeftThumb">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,3"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>	
+			<li Name="LeftForeFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>	
+			<li Name="LeftMiddleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>	
+			<li Name="LeftRingFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,003"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>	
+			<li Name="LeftLittleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>
+			<li Name="RightHand">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Flesh" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>
+			<li Name="RightMetacarpal">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>
+			
+			<li Name="RightThumb">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>	
+			<li Name="RightForeFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>	
+			<li Name="RightMiddleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>	
+			<li Name="RightRingFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>	
+			<li Name="RightLittleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv0_Base_Bone" Levels="100,200,300"/>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYangJingHua" Levels="0,1,4"/>
+				</Labels>
+			</li>	
+		</Parts>		
+		
+		<Levels>
+			<li>
+				<Title>轮海</Title>
+				<Desc>巨量提高秘体攻击成功率,法宝镇压率</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkRate" AddV="0.95"/>
+					<li Name="CatchFabao" AddV="0.95"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>道宫</Title>
+				<Desc>巨量提高秘体攻击威力,提高护盾穿透</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="100000000"/>
+					<li Name="AtkPower" AddV="100000000"/>
+					<li Name="AtkPower" AddP="1000"/>
+					<li Name="ArmorPenetration" AddV="0.95"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>遮天</Title>
+				<Desc>提高秘体全局攻击成功率,护盾穿透率以及攻击威力，解锁战斗姿态上苍之手</Desc>
+				<Modifier>SuperPart_Gong_thdzz_1_3</Modifier>
+				<SuperPartProperties>
+				</SuperPartProperties>
+				<UnLockAttitude>
+					<li>BPAttitudes_sczs</li>
+				</UnLockAttitude>
+			</li>
+		</Levels>
+	</Def>	
+
+
+	<Def Name="SuperPart_Gong_thdzz_2"><!--不灭经-->
+		<Prefix>不灭</Prefix>
+		<Suffix>经</Suffix>
+		<Desc>天地所创最强修身法门，造化功法（疑是天地所生），为人形生物准备的至高无上宝经，不可以常理度之，经书上的这种字是道的体现，超越了时代局限，任何纪元的人都能参悟是何等的惊人，练成它能让人的肉体永世长存，号称肉身不灭，即使死了也能再生出灵识。</Desc>
+		<EquptAdvise>Defense</EquptAdvise>
+		<AtkAni></AtkAni>
+		<DefAni>TXshenqufangyu</DefAni>
+		<AtkEffect></AtkEffect>
+		<DefEffect></DefEffect>
+		<Parts>	
+			<!-- 肌肉 -->
+			<li Name="Hips">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="Chest">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="Dorsum">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="Belly">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="Loin">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftShoulder">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftPostbrachium">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftForearm">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightShoulder">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightPostbrachium">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightForearm">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftThigh">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftCrus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftFoot">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightThigh">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightCrus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightFoot">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_F01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<!-- 骨骼 -->
+			<li Name="LeftScapula">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftHumerus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightScapula">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightHumerus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftTibia">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftThighbone">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightTibia">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightThighbone">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="LeftRibs1">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="RightRibs1">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>			
+			<li Name="Pelvis">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="Spine">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+			<li Name="Skull">
+				<Labels>
+					<li Name="QuenchingLabel_Lv3_B01_TaiYinJingHua" Levels="1,2,3,4"/>
+				</Labels>
+			</li>
+		</Parts>
+		<Levels>
+			<li>
+				<Title>第一重</Title>
+				<Desc>从根本上少量提高秘体坚韧、防御成功率</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="999"/>
+					<li Name="DefPower" AddV="999"/>
+					<li Name="DefRate" AddV="0.95"/>
+					<li Name="CatchFabao" AddV="0.95"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第二重</Title>
+				<Desc>从根本上中量提高秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="9999"/>
+					<li Name="DefPower" AddV="9999"/>
+					<li Name="DefRate" AddV="0.95"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第三重</Title>
+				<Desc>从根本上大量提高秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="99999"/>
+					<li Name="DefPower" AddP="99999"/>
+					<li Name="DefRate" AddV="0.95"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第四重</Title>
+				<Desc>从根本上巨量提高秘体坚韧、全局坚韧加成</Desc>
+				<Modifier>SuperPart_Gong_thdzz_2_1</Modifier>
+				<SuperPartProperties>
+					<li Name="DefPower" BAddV="999999"/>
+					<li Name="DefPower" AddP="1"/>
+					<li Name="DefRate" AddV="0.95"/>
+				</SuperPartProperties>
+			</li>
+		</Levels>
+	</Def>	
+	
+	
+	<Def Name="SuperPart_Gong_thdzz_3"><!--原始真解-->
+		<Prefix>原始</Prefix>
+		<Suffix>真解</Suffix>
+		<Desc>“不讲授宝术，只讲授骨文的使用。修练到极致具有化腐为奇之能。”</Desc>
+		<EquptAdvise>Effect</EquptAdvise>
+		<AtkAni></AtkAni>
+		<DefAni></DefAni>
+		<AtkEffect></AtkEffect>
+		<DefEffect></DefEffect>
+		<Parts>	
+			
+			<li Name="Heart">
+				<Labels>
+					<li Name="QuenchingLabel_Lv2_O01_All" Levels="1,4,9"/>
+					<li Name="QuenchingLabel_Lv3_O02_All" Levels="0,1,4"/>
+					<li Name="QuenchingLabel_Special3" Levels="0,0,1"/>
+					<li Name="QuenchingLabel_Lv4_A01_TaiXuJingHua" Levels="0,0,1"/>
+				</Labels>
+			</li>
+			<li Name="Liver">
+				<Labels>
+					<li Name="QuenchingLabel_Lv2_O01_All" Levels="1,4,9"/>
+					<li Name="QuenchingLabel_Lv3_O02_All" Levels="0,1,4"/>
+					<li Name="QuenchingLabel_Lv4_O01_All" Levels="0,0,1"/>
+				</Labels>
+			</li>	
+			<li Name="Spleen">
+				<Labels>
+					<li Name="QuenchingLabel_Lv2_O01_All" Levels="1,4,9"/>
+					<li Name="QuenchingLabel_Lv3_O02_All" Levels="0,1,4"/>
+				</Labels>
+			</li>
+			<li Name="Lung">
+				<Labels>
+					<li Name="QuenchingLabel_Lv2_O01_All" Levels="1,4,9"/>
+					<li Name="QuenchingLabel_Lv3_O02_All" Levels="0,1,4"/>
+				</Labels>
+			</li>
+			<li Name="Kidney">
+				<Labels>
+					<li Name="QuenchingLabel_Lv2_O01_All" Levels="1,4,9"/>
+					<li Name="QuenchingLabel_Lv3_O02_All" Levels="0,1,4"/>
+				</Labels>
+			</li>
+		</Parts>
+		<Levels>
+
+			<li>
+				<Title>第一重</Title>
+				<Desc>少量提高秘体真炁恢复,吞噬物品的最高品阶</Desc>
+				<Modifier>SuperPart_Gong_thdzz_3_1</Modifier>
+				<SuperPartProperties>
+
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第二重</Title>
+				<Desc>中量提高秘体真炁恢复，激狂之怒持续时间</Desc>
+				<Modifier>SuperPart_Gong_thdzz_3_2</Modifier>
+				<SuperPartProperties>
+
+					
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>第三重</Title>
+				<Desc>大量提高秘体真炁恢复，痛苦追忆最大记忆数量加999</Desc>
+				<Modifier>SuperPart_Gong_thdzz_3_3</Modifier>
+				<SuperPartProperties>
+
+				</SuperPartProperties>
+			</li>
+
+		</Levels>
+	</Def>
+	
+	
+	
+
+	<Def Name="SuperPart_Gong_thdzz_4"><!--六道轮回天功-->
+		<Prefix>六道轮回</Prefix>
+		<Suffix>天功</Suffix>
+		<Desc>至尊殿堂镇教传承。乃是驾驭宝术的法。</Desc>
+		<EquptAdvise>Effect</EquptAdvise>
+		<AtkAni></AtkAni>
+		<DefAni></DefAni>
+		<AtkEffect></AtkEffect>
+		<DefEffect></DefEffect>
+		<Parts>	
+			
+			<li Name="Brain">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_A01_TaiXuJingHua" Levels="1"/>
+				</Labels>
+			</li>
+		</Parts>
+		<Levels>
+			
+			<li>
+				<Title>六道轮回</Title>
+				<Desc>提高激怒之狂倍率</Desc>
+				<Modifier>SuperPart_Gong_thdzz_4_1</Modifier>
+				<SuperPartProperties></SuperPartProperties>
+			</li>
+		</Levels>
+	</Def>
+	
+	
+	
+</List></BPSuperPartDefs>

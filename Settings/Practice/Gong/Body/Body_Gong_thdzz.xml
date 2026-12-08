@@ -1,0 +1,240 @@
+﻿<Gongs><List>
+	<Gong Name="Body_Gong_thdzz">  
+		<DisplayName>他化大自在法</DisplayName>
+		<Desc>荒天帝一生的道果显化，乃是无上秘术，能够变化万物，可化自在，可化万古，可化岁月，可化盖世之强者，可无限制复制存在于历史上的先人出来作战，堪称世间第一无赖法，群攻无敌。</Desc>
+		<SelectDesc>荒的最强底牌（依靠它多次化解危难和救下自己），是荒目前到结局时创出的最强法，首次出现在帝关前，以帝落时代的那滴古血的力量施展而出的奇异秘术（实则是荒自己来至未来的血）。能化出强大法体助阵（借道果）。他化自在、他化万古、他化岁月、他化轮回、他化脚印帝、他化柳神、他化混世魔猿、他化鲲鹏王、他化雷帝、他化真凰、他化天角蚁、他化麒麟、他化九叶剑草、他化真龙等等强者（目前最强状态是荒化出四个自己（周遭还有没有显现的模糊身影），这不是一般法体或分身，凝聚出的身影跟真身没有任何区别，同样能祭出分身等），这些风华绝代至强者走出来跟荒并肩而立一起和敌人厮杀。</SelectDesc>
+		<FiveBaseNeed>-1,-1,-1,-1,-1</FiveBaseNeed>
+		<ElementKind>None</ElementKind>
+		<GongKind>Body</GongKind>
+		<Hide>1</Hide>
+		<SuperParts>
+			<li>SuperPart_Gong_thdzz_1</li>
+		</SuperParts>
+		<QuenchingMethods>
+			<li>BPQuenchingMethods_6</li>
+			<li>BPQuenchingMethods_ReQuenching</li>
+		</QuenchingMethods>
+		<Magic>
+			<li>Magic_Body_Banyunqixue</li>
+			<li>Magic_Body_thdzz</li>
+		</Magic>
+		<Stages>
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>搬血境</DisplayName>
+				<Desc></Desc>
+				<Value>64000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>血肉新生</DisplayName>
+						<Desc></Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Neck1</AddModifier>
+						
+						<QuenchingMethods>
+							<li>SYS_yishan</li>
+						</QuenchingMethods>
+						
+						<SuperParts>
+							<li>SuperPart_Gong_thdzz_2</li>
+						</SuperParts>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="4">
+				<DisplayName>洞天境</DisplayName>
+				<Desc></Desc>
+				<Value>128000</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>洞天</DisplayName>
+						<Desc></Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Neck1</AddModifier>
+						
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_Sp1</li>
+						</QuenchingMethods>
+						
+						<SuperParts>
+							<li>SuperPart_Gong_thdzz_3</li>
+						</SuperParts>
+					</Neck>
+				</Necks>
+			</Stage>				
+		
+			<Stage Name="Stage3" Level="5">
+				<DisplayName>尊者境</DisplayName>
+				<Desc>曾通过小涅丹步入，于元天秘境重塑。</Desc>
+				<Value>25600</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>尊者</DisplayName>
+						<Desc></Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Neck1</AddModifier>
+						
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_Sp2</li>
+						</QuenchingMethods>
+						
+						<SuperParts>
+							<li>SuperPart_Gong_thdzz_4</li>
+						</SuperParts>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage4" Level="6">
+				<DisplayName>神火境</DisplayName>
+				<Desc>三千道火熬炼己身，点燃神火，修出一道仙气；万道为火、自身为炉、点燃神火、十死无生，修出第二道仙气，渡当时最强雷劫，修出第三道仙气，直入真一。</Desc>
+				<Value>51200</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>神火</DisplayName>
+						<Desc></Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Neck1</AddModifier>
+						
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_1_1</li>
+						</QuenchingMethods>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage6" Level="7">
+				<DisplayName>圣祭境</DisplayName>
+				<Desc>将三道仙气化为大道之花，最早的一朵结出大道之果，化为过去身。</Desc>
+				<Value>204800</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>圣祭</DisplayName>
+						<Desc></Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Neck1</AddModifier>
+						
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_3</li>
+						</QuenchingMethods>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage7" Level="8">
+				<DisplayName>天神境</DisplayName>
+				<Desc>三朵大道之花结成，肉身元神可超虚道境，堪称自古天神第一人；唯一洞天极致压缩成就阴阳神图；黄泉一游，四道轮回印加身；以身为种，体内众门现形，晋升虚道。</Desc>
+				<Value>409600</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>天神</DisplayName>
+						<Desc></Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Neck1</AddModifier>
+						
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_6</li>
+						</QuenchingMethods>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage8" Level="9">
+				<DisplayName>虚道境</DisplayName>
+				<Desc>以身为种，十洞天压缩极致，欺天避死劫，绝境中融合仙古今世法，成功开启丹田众门形成生轮死海，等同于遮天体系中第一秘境之轮海秘境。渡过九天十地劫。第二朵大道之花孕育出生灵，化为现在身，始气显化，大道生灵现在身显化，观生灭轮回，悟道入斩我。初步走出后世遮天修炼体系之路。。</Desc>
+				<Value>819200</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>虚道</DisplayName>
+						<Desc></Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Neck1</AddModifier>
+						
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_2</li>
+						</QuenchingMethods>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage9" Level="10">
+				<DisplayName>斩我境</DisplayName>
+				<Desc>斩天心，战天意，直升斩我中期境。于异域引完整天道法则入体，涅槃重生。于雷电深渊旁引天劫，度千灭雷劫，斩我境圆满，比普通教主强大一层次。</Desc>
+				<Value>1638400</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>圣祭</DisplayName>
+						<Desc></Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Neck1</AddModifier>
+						
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_4</li>
+						</QuenchingMethods>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage10" Level="11">
+				<DisplayName>至尊境</DisplayName>
+				<Desc>不寻求外天地大道而是万念焚道，打破五百年至尊魔咒，古往今来最年轻的至尊。末法来临，以天意洪炉淬链己身，融炼诸法。开启体内道宫、四极、化龙、仙台等秘境，真正创出了遮天修炼体系，渡九年灭杀雷劫，创法初成。自裂至尊体，不借天道，自遁一重修，重返至尊，自此折仙咒无效，踏出半步登临极道之巅；创愿力法，愿力化分身；活了八世（等于历经八世），可伐乱古真仙不朽。</Desc>
+				<Value>3276800</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>至尊</DisplayName>
+						<Desc></Desc>
+						<CostTime>200</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Neck1</AddModifier>
+						
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_5</li>
+						</QuenchingMethods>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+
+			<Stage Name="Stage11" Level="12">
+				<DisplayName>仙境</DisplayName>
+				<Desc></Desc>
+				<Value>6553600</Value>
+				<Necks>
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>真仙</DisplayName>
+						<Desc>于虚空仙金碑与己搏杀，验自身极限，百战不死，万战不灭，末法时代逆活九世引成仙异象、渡成仙劫成仙，九世红尘是为红尘仙，可杀准仙王。得原始真解超脱篇，创法大成，渡百年天劫。冲击仙王境，遭遇截杀，半渡仙王劫肉身成仙王。五十万载沉寂，十道轮回印记归一，步上仙王路。</Desc>
+						<NeckCountdown>1800</NeckCountdown>
+						<ThunderValue>10000</ThunderValue>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="0.2" Kind="Thunder">
+						<DisplayName>仙王</DisplayName>
+						<Desc>面对仙王杀局，渡死劫，十道轮回印合一，五大秘境升华，开辟出第六秘境“举头三尺有神明”，踏出仙王极尽路，登临仙王绝颠。凝炼萃取所学天功宝术以及自身之道，以五大秘境催动，第六大秘境融以万千道则，雷池表象，阐释最本源之奥义，是为法则池，可镇压炼化被捉之元神；将第六秘境自身神融入体内，入准仙帝境</Desc>
+						<NeckCountdown>1800</NeckCountdown>
+						<ThunderValue>10000</ThunderValue>
+						<AddModifier>Gong_Thunder1</AddModifier>
+					</Neck>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>准仙帝</DisplayName>
+						<Desc>借仙金法阵，引异域诸王之力化入法阵中，借外力以融合发光小人“自身神”与肉身加速融合。激烈进行，等若提前剥茧一般，一个弄不好化蝶不成，蛹先亡。最后成功融合终破开王境，跨入帝路成为准仙帝却留下大道之伤，用了数十万年休养才治好，伤痕尽消，修为稳固。因悲恸而蜕变，十万年悟道，数度蜕变涅槃（生出仙胎一只脚踏进仙帝境界了，如同灭世老人一样境界却比灭世老人强大。所谓的蜕变，强大而完满的躯体，不能长期保持住。想要真正圆满走向仙帝境需闯过仙帝之路，可这条路艰险危险到让人绝望。荒一只脚踏进仙帝境就已经能镇压炼化准仙帝的元神了包括灭世老人的）。开拓自己的大道，演绎自身无敌法的雏形，草创“他化自在法”，短暂踏入仙帝领域，为跨入仙帝打下基础）。解密对黑暗克制（造化术：生之力绵绵不绝，自身血气滚滚，生之气太浓郁，甚至造化万物，演绎出至高大道来。</Desc>
+						<CostTime>2000000</CostTime>
+					</Neck>
+					<Neck Location="1" Kind="God">
+						<DisplayName>仙帝</DisplayName>
+						<Desc>身化亿万血雨，洒落万古岁月，经历无数时空的熬炼，岁月长河的洗礼，他化万古，他化自在，重聚真身，完全踏入仙帝领域，正式完善为盖世帝法“他化自在大法”，以万世无敌之姿斩杀了完美世界活得最久和实力第一的尸骸仙帝。</Desc>
+						<ThunderValue>520000</ThunderValue>
+						<NeckCountdown>18000</NeckCountdown>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

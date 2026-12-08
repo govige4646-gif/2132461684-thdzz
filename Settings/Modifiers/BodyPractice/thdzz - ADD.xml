@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+	<Modifier Name="Neck1" Type="Normal">
+		<DisplayName>体修加成</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="BodyPratice_BodyRecover" AddV="0.02"/><!--炼体者肉体自愈率 0.005 0.02-->
+				<li Name="BodyPratice_MaxZhenQi" AddV="10000"/><!--真炁最大值 1000 10000 -->
+				<li Name="BodyPratice_RecoverZhenQi" AddV="5"/><!--真炁恢复速度基础值 2 5-->
+				<li Name="BodyPratice_RecoverZhenQi" AddP="5"/><!--真炁恢复速度加成 2 5-->
+				<li Name="BodyPratice_DefenseRecoverZhenQi" AddV="0.5"/><!--回气状态下的回气速度 0.05 0.5-->
+				<li Name="BodyPratice_BodyStrong" AddV="9"/><!--身体强大系数。 1 9-->
+				<li Name="BodyPratice_QuenchingSpeed" AddP="10"/><!--淬体速度 0.01 10-->
+				
+				<li Name="BodyPractice_Other_TunaAddp" AddP="2"/><!--额外吐纳效果加成。 -0.45 2-->
+				<li Name="BodyPratice_SuperPartCostAddP" AddP="-1"/><!--秘体真炁消耗速度加成 -1 1-->
+				<li Name="BodyPratice_SuperPartRecoverAddP" AddP="1"/><!--秘体真炁恢复速度加成 1 1 -->
+				<li Name="BodyPractice_AngerFireNum" AddV="5"/><!--痛苦追忆最大记忆数量 0 5-->
+				<li Name="BodyPractice_AngerFireEffectAddp" AddP="10"/><!--激狂之怒效果倍率 0 10-->
+				<li Name="BodyPractice_EatItemMaxRate" AddV="10"/><!--吞噬物品的最高品阶。 1 10-->
+				<li Name="BodyPractice_EatItemProduceCountAddp" AddP="1"/><!--吞噬后获得精华数量的提升比率 0 1-->
+				<li Name="BodyPractice_EatItemProduceRateAddp" AddP="1"/><!--吞噬后得到精华的几率提升比率 0 1-->
+				<li Name="BodyPractice_SuperPartAddp_AtkPower" AddV="10"/><!--伤害百分比加成 10-->
+				<li Name="BodyPractice_SuperPartAddp_DefPower" AddV="10"/><!--坚韧百分比加成 10-->
+				<li Name="BodyPractice_SuperPartAddp_AtkRate" AddV="10"/><!--命中率百分比加成 10-->
+				<li Name="BodyPractice_SuperPartAddp_DefRate" AddV="10"/><!--防御百分比加成 10-->
+				<li Name="BodyPractice_SuperPartAddp_ArmorPenetration" AddV="10"/><!--穿透百分比加成 10-->
+				<li Name="BodyPractice_SuperPartAddp_CatchFabao" AddV="10"/><!--镇压百分比加成 10-->
+				<li Name="BodyPractice_SuperPartAddv_AtkPower" AddV="10000"/><!--伤害百分比加值 10000-->
+				<li Name="BodyPractice_SuperPartAddv_DefPower" AddV="10000"/><!--坚韧百分比加值 10000-->
+				<li Name="BodyPractice_SuperPartAddv_AtkRate" AddV="2"/><!--攻击命中率百分比加成  2-->
+				<li Name="BodyPractice_SuperPartAddv_DefRate" AddV="2"/><!--防御成功率百分比加成  2-->
+				<li Name="BodyPractice_SuperPartAddv_ArmorPenetration" AddV="2"/><!--穿透百分比加成 2-->
+				<li Name="BodyPractice_SuperPartAddv_CatchFabao" AddV="2"/><!--镇压百分比加成 2-->
+				<li Name="BodyPratice_SuperPartRecoverAddP" AddV="2"/><!--秘体恢复速度加成 2-->
+				<li Name="ToleranceTMin" AddV="-99999"/>
+		 		<li Name="ToleranceTMax" AddV="99999"/>
+		 		<li Name="NutritionRecoveryConstant" AddV="1"/>
+		 		<li Name="WaterRecoveryConstant" AddV="1"/>
+		</Properties>
+	</Modifier>
+  </List>
+</ModifierDefs>

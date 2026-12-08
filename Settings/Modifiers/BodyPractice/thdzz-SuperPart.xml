@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModifierDefs>
+  <List>
+	<Modifier Name="SuperPart_Gong_thdzz_1_3" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc>岁月之钟</Desc>
+		<MaxStack>5</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="BodyPractice_SuperPartAddv_AtkRate" AddV="1000000"/><!--命中率百分比加成 -1000000 1000000-->
+			<li Name="BodyPractice_SuperPartAddp_ArmorPenetration" AddV="90"/><!--穿透百分比加成 -90 90-->
+			<li Name="BodyPractice_SuperPartAddp_AtkPower" AddV="90"/><!--伤害百分比加成 -90 90-->
+		</Properties>
+	</Modifier>
+	<Modifier Name="SuperPart_Gong_thdzz_2_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc>以身为种</Desc>
+		<MaxStack>5</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+			<li Name="BodyPractice_SuperPartAddv_DefPower" AddV="1000000"/><!--坚韧百分比加成 -1000000 1000000-->
+			<li Name="BodyPractice_SuperPartAddp_DefPower" AddV="90"/><!--防御百分比加成 -90 90-->
+		</Properties>
+	</Modifier>
+	<Modifier Name="SuperPart_Gong_thdzz_3_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc>袖里乾坤</Desc>
+		<MaxStack>5</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+					<li Name="RecoverQi" AddV="999999"/>
+					<li Name="BodyPractice_EatItemMaxRate" AddV="10"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="SuperPart_Gong_thdzz_3_2" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc>雷道四绝天</Desc>
+		<MaxStack>5</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+					<li Name="RecoverQi" AddV="999999"/>
+					<li Name="BodyPractice_AngerFireDuration" AddV="999"/>
+		</Properties>
+	</Modifier>
+	<Modifier Name="SuperPart_Gong_thdzz_3_3" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc>草灭剑诀</Desc>
+		<MaxStack>5</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+					<li Name="RecoverQi" AddP="999999"/>
+					<li Name="BodyPractice_AngerFireNum" AddV="10"/>
+		</Properties>
+	</Modifier>
+
+	<Modifier Name="SuperPart_Gong_thdzz_4_1" Type="Normal">
+		<DisplayName></DisplayName>
+		<Desc>荒无剑诀</Desc>
+		<MaxStack>5</MaxStack>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<Properties>
+				<li Name="BodyPractice_AngerFireEffectAddp" AddV="100"/>
+		</Properties>
+	</Modifier>
+  </List>
+</ModifierDefs>
